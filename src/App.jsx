@@ -224,7 +224,7 @@ function Reserve() {
           <p>Available daily · 6:00 PM – 11:30 PM · Confirmation sent via WhatsApp.</p>
           <div className="reserve-meta">
             <div><b>Location</b> — Katara Hills, Bhopal, MP 462043</div>
-            <div><b>Phone</b> — +91 98765 43210</div>
+            <div><b>Phone</b> — +91 92852 56731</div>
             <div><b>Email</b> — reserve@velora.in</div>
           </div>
         </Reveal>
@@ -284,7 +284,7 @@ function Footer() {
           </div>
           <div className="col">
             <h4>Contact</h4>
-            <p>+91 98765 43210</p>
+            <p>+91 92852 56731</p>
             <p>reserve@velora.in</p>
             <p>Daily · 6 PM – 11:30 PM</p>
           </div>
